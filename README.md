@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm Yadvendra Singh Rathore 👋
 
-<!--
-**yadvendrarathore/yadvendrarathore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Pune, India
 
-Here are some ideas to get you started:
+I am learning Data Analytics by building real projects, not just watching tutorials.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently Learning:**
+- SQL - Joins, Aggregations, Subqueries
+- Python - Pandas, NumPy
+- Excel & Power BI (Coming Soon)
+
+**My Projects:**
+- 📊 [SQL LeetCode Solutions](https://github.com/yadvendrarathore/sql-leetcode-solutions) - Solved 5+ SQL problems with clean, explained code
+
+**My Goal:**
+To become a Job-Ready Data Analyst and help businesses make data-driven decisions.
+
+📫 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/yadvendra-rathore) | [GitHub](https://github.com/yadvendrarathore)

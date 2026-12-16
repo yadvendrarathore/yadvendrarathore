@@ -15,4 +15,4 @@ I am learning Data Analytics by building real projects, not just watching tutori
 **My Goal:**
 To become a Job-Ready Data Analyst and help businesses make data-driven decisions.
 
-📫 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/yadvendra-rathore) | [GitHub](https://github.com/yadvendrarathore)
+📫 **Let's Connect:**www.linkedin.com/in/yadvendra-singh-rathod-176b80439| [GitHub](https://github.com/yadvendrarathore)
